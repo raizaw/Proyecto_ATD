@@ -2,3 +2,4 @@
 .env
 uv.lock
 pyproject.toml
+/received_files/
